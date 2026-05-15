@@ -12,7 +12,7 @@
 #### Проверка через play-book на идемпотентность
 ![module5-6](https://github.com/IthnHuitn/my_own_collection/blob/master/files/screenshots/module5-6.png)
 ---
-#### Установка collection из локального архива + роверка работоспособности
+#### Установка collection из локального архива + проверка работоспособности
 ![module15-16](https://github.com/IthnHuitn/my_own_collection/blob/master/files/screenshots/module15-16.png)
 
 ---
