@@ -1,0 +1,10 @@
+---
+- name: Test file_creator role
+  hosts: localhost
+  gather_facts: no
+  collections:
+    - evilmc.yandex_cloud_elk
+  roles:
+    - role: file_creator
+      file_path: "/tmp/role_test_file.txt"
+      file_content: "This file was created by the file_creator role!\nRole is working correctly."

@@ -1,0 +1,20 @@
+---
+namespace: evilmc
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+authors:
+  - Your Name <your.email@example.com>
+description: Collection for Yandex Cloud ELK with custom file creation module
+license: GPL-3.0-or-later
+tags:
+  - yandex
+  - cloud
+  - elk
+  - file
+dependencies: {}
+repository: https://github.com/yourusername/my_own_collection
+build_ignore:
+  - '*.tar.gz'
+  - '.gitignore'
+  - 'playbook_use_role.yml'
